@@ -3,5 +3,6 @@
 int main() {
     printf("Hello, World!\n");
     printf("This is a test file with a special character in the path: test%27\n");
+    printf("The special character %27 represents an apostrophe (') in URL encoding.\n");
     return 0;
 }
